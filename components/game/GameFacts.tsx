@@ -38,15 +38,20 @@ export default function GameFacts() {
             </tr>
           </thead>
           <tbody>
-            {FOURTH_SHADOW.languages.map((language) => (
-              <tr key={language} className="border-t border-chalk/8">
+            {FOURTH_SHADOW.languages.map(({ name, support }) => (
+              <tr key={name} className="border-t border-chalk/8">
                 <th scope="row" className="py-3 font-normal">
-                  {language}
+                  {name}
                 </th>
-                {AUDIO.map((a) => (
-                  <td key={a} className="text-center text-blood-lit">
-                    <span aria-hidden>✓</span>
-                    <span className="sr-only">Supported</span>
+                {AUDIO.map((a, i) => (
+                  <td
+                    key={a}
+                    className={`text-center ${support[i] ? "text-blood-lit" : "text-chalk/25"}`}
+                  >
+                    <span aria-hidden>{support[i] ? "✓" : "—"}</span>
+                    <span className="sr-only">
+                      {support[i] ? "Supported" : "Not supported"}
+                    </span>
                   </td>
                 ))}
               </tr>

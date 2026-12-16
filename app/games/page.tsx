@@ -3,18 +3,18 @@ import Image from "next/image";
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import { STEAM_PATH } from "@/components/game/PlatformIcons";
-import { GAMES, STEAM_URL, UPCOMING } from "@/lib/site";
+import { GAMES, STEAM_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Games",
   description:
-    "Fourth Shadow / நான்காம் நிழல் and what comes after it, from ATTI Games.",
+    "Fourth Shadow / நான்காம் நிழல், from ATTI Games.",
 };
 
 export default function GamesPage() {
   return (
     <section className="mx-auto max-w-[1440px] px-5 pb-28 pt-[128px] sm:px-8 sm:pt-[168px]">
-      <p className="eyebrow">௦௩ / Games</p>
+      <p className="eyebrow">Games</p>
       <Reveal wipe>
         <h1 className="display mt-8 text-[clamp(2.4rem,7.2vw,5.6rem)] uppercase">
           The <span className="ember-text">slate</span>
@@ -78,18 +78,6 @@ export default function GamesPage() {
                 <path d={STEAM_PATH} />
               </svg>
             </a>
-          </Reveal>
-        ))}
-
-        {UPCOMING.map((p, i) => (
-          <Reveal key={p.code} delay={0.06 * (i + 1)}>
-            <div className="flex flex-col gap-4 border border-dashed border-white/10 px-7 py-9 sm:flex-row sm:items-center sm:justify-between">
-              <p className="font-display text-sm uppercase tracking-[0.24em] text-ash-500">
-                {p.code}
-              </p>
-              <p className="text-[0.82rem] text-ash-500">{p.note}</p>
-              <p className="eyebrow">Undisclosed</p>
-            </div>
           </Reveal>
         ))}
       </div>

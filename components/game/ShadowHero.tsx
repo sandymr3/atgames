@@ -331,7 +331,7 @@ export default function ShadowHero() {
       >
         <div className="pt-[74px]">
           <p className="tamil text-[0.85rem] tracking-[0.2em] text-chalk/70">
-            வகுப்பு: ௭-அ
+            வகுப்பு: 7-அ
           </p>
           <p className="mt-2 text-[0.62rem] uppercase tracking-[0.32em] text-chalk/35">
             Class 7-A · Attendance 15

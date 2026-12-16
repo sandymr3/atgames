@@ -9,6 +9,7 @@ import GameFacts from "@/components/game/GameFacts";
 import PlatformIcons from "@/components/game/PlatformIcons";
 import ScreenshotGallery from "@/components/game/ScreenshotGallery";
 import SystemRequirements from "@/components/game/SystemRequirements";
+import TrailerEmbed from "@/components/game/TrailerEmbed";
 import WishlistButton from "@/components/game/WishlistButton";
 import Reveal from "@/components/Reveal";
 import { FOURTH_SHADOW, GAMES, STEAM_URL } from "@/lib/site";
@@ -30,7 +31,7 @@ const JSON_LD = {
   description: FOURTH_SHADOW.description,
   url: "https://atgames.studio/games/fourth-shadow",
   image: "https://atgames.studio/game/capsule.jpg",
-  genre: ["Horror", "Survival Horror", "Adventure"],
+  genre: ["Adventure", "Indie", "Horror", "Survival Horror"],
   gamePlatform: "PC",
   operatingSystem: "Windows",
   applicationCategory: "Game",
@@ -39,6 +40,13 @@ const JSON_LD = {
   author: { "@type": "Organization", name: "Atti Games" },
   publisher: { "@type": "Organization", name: "Atti Games" },
   sameAs: STEAM_URL,
+  trailer: {
+    "@type": "VideoObject",
+    name: FOURTH_SHADOW.trailer.title,
+    description: FOURTH_SHADOW.description,
+    thumbnailUrl: "https://atgames.studio/game/trailer.webp",
+    embedUrl: `https://www.youtube.com/embed/${FOURTH_SHADOW.trailer.youtubeId}`,
+  },
 };
 
 /* The couplet already chalked on the blackboard in the key art —
@@ -134,6 +142,14 @@ export default function FourthShadowPage() {
               ))}
             </dl>
           </BoardPanel>
+        </Reveal>
+      </section>
+
+      {/* ── trailer ──────────────────────────────────────────────────── */}
+      <section className="mx-auto max-w-[1200px] px-5 pb-24 sm:px-8 sm:pb-32">
+        <SectionLabel>Trailer</SectionLabel>
+        <Reveal>
+          <TrailerEmbed />
         </Reveal>
       </section>
 

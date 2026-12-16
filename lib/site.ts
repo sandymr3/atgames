@@ -147,7 +147,15 @@ export const FOURTH_SHADOW = {
     ["Platform", "Windows PC"],
     ["Features", "Single-player · Family Sharing"],
   ],
-  languages: ["English", "Tamil"],
+  /** interface, full audio, subtitles — as the Steam language table has it */
+  languages: [
+    { name: "English", support: [true, false, true] },
+    { name: "Tamil", support: [true, true, true] },
+  ],
+  trailer: {
+    youtubeId: "kR9KqcCfmHE",
+    title: "Fourth Shadow official trailer",
+  },
   mature:
     "This game contains horror, suspense, and disturbing imagery, including hostile creatures and human bones. Players may encounter bloody props, graphic gore, dark environments, sudden scares, and unsettling audio-visual effects. The game explores themes of fear, danger, and survival that may be disturbing to some players.",
   requirements: [
@@ -175,11 +183,6 @@ export const FOURTH_SHADOW = {
     },
   ],
 } as const;
-
-export const UPCOMING = [
-  { code: "PROJECT உ", note: "Untitled horror game" },
-  { code: "PROJECT ங", note: "Untitled simulation game" },
-] as const;
 
 /**
  * `photo` is optional and null until someone supplies one. Drop an image in

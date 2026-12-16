@@ -20,7 +20,7 @@ export default function AboutPage() {
           opacity={0.55}
         />
         <div className="relative z-10 mx-auto max-w-[1440px] px-5 sm:px-8">
-          <p className="eyebrow">௦௧ / About</p>
+          <p className="eyebrow">About</p>
           <Reveal wipe>
             <h1 className="display mt-8 max-w-4xl text-[clamp(2.4rem,7.2vw,5.6rem)] uppercase">
               We make games <br className="hidden sm:block" />
@@ -80,7 +80,7 @@ export default function AboutPage() {
       {/* ── bento values ─────────────────────────────────────────────── */}
       <section className="mx-auto max-w-[1440px] px-5 pb-28 sm:px-8">
         <div className="flex items-center gap-5 pb-10">
-          <p className="eyebrow">௦௨ / What we hold</p>
+          <p className="eyebrow">What we hold</p>
           <span className="h-px flex-1 bg-white/8" />
         </div>
 

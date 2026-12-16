@@ -59,7 +59,7 @@ export default function FeaturedGame() {
         <div className="grid items-center gap-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)]">
           <div>
             <div className="flex items-center gap-4">
-              <span className="eyebrow">௦௨ / Coming soon to Steam</span>
+              <span className="eyebrow">Coming soon to Steam</span>
               <span className="h-px flex-1 bg-white/10" />
             </div>
 
@@ -79,7 +79,7 @@ export default function FeaturedGame() {
                 ["Genre", game.genre],
                 ["Platform", "Windows PC · Steam"],
                 ["Release", game.release],
-                ["Language", "தமிழ் · English"],
+                ["Language", "Tamil audio · English & Tamil text"],
               ].map(([k, v]) => (
                 <div key={k}>
                   <dt className="eyebrow">{k}</dt>
