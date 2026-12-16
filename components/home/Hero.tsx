@@ -92,7 +92,7 @@ export default function Hero() {
         <div aria-hidden className="relative h-14 w-px overflow-hidden bg-white/10">
           <span className="absolute inset-x-0 top-0 h-5 animate-[scrollcue_2.4s_cubic-bezier(0.65,0,0.35,1)_infinite] bg-ember" />
         </div>
-        <span className="eyebrow hidden sm:block">௦௧ / ஸ்டுடியோ</span>
+        <span className="eyebrow hidden sm:block">ஸ்டுடியோ</span>
       </motion.div>
     </section>
   );

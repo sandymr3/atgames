@@ -6,7 +6,7 @@ import type { ReactNode } from "react";
  * would plausibly be written up at the front of the room.
  */
 export default function BoardPanel({
-  header = "வகுப்பு: ௭-அ",
+  header = "வகுப்பு: 7-அ",
   children,
   className = "",
 }: {

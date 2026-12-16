@@ -38,7 +38,7 @@ export default function KuralBlock({ compact = false }: { compact?: boolean }) {
       viewport={{ once: true, margin: "-12% 0px" }}
     >
       <div className="flex items-center gap-4">
-        <span className="tamil text-sm text-ember">௪௬௭</span>
+        <span className="text-sm text-ember">Kural {KURAL.number}</span>
         <span className="h-px flex-1 bg-linear-to-r from-ember/60 via-white/10 to-transparent" />
         <span className="tamil text-[0.8rem] text-ash-400">{KURAL.chapter}</span>
       </div>

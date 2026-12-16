@@ -75,20 +75,15 @@ export default function HomePage() {
           </div>
         </div>
 
-        <div className="mt-24 grid grid-cols-2 gap-px overflow-hidden border border-white/8 bg-white/8 md:grid-cols-4">
+        <div className="mt-24 grid grid-cols-1 gap-px overflow-hidden border border-white/8 bg-white/8 sm:grid-cols-3">
           {[
-            ["௧", "Title in production"],
-            ["௨", "More in pre-production"],
+            ["Fourth Shadow", "In production · coming soon to Steam"],
             ["100%", "Tamil-first writing"],
-            ["2026", "First release window"],
+            ["PC", "Windows, on Steam"],
           ].map(([n, label], i) => (
             <Reveal key={label} delay={i * 0.07}>
               <div className="h-full bg-ink-900 px-6 py-10">
-                <p
-                  className={`${
-                    i < 2 ? "tamil" : "display"
-                  } text-3xl text-ember-gold sm:text-4xl`}
-                >
+                <p className="display text-2xl text-ember-gold sm:text-3xl">
                   {n}
                 </p>
                 <p className="mt-4 text-[0.72rem] uppercase leading-relaxed tracking-[0.16em] text-ash-400">

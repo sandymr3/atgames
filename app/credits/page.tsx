@@ -15,7 +15,7 @@ export default function CreditsPage() {
       <section className="relative overflow-hidden pb-20 pt-[128px] sm:pt-[168px]">
         <TamilParticleBackground className="z-0" density={0.5} opacity={0.5} />
         <div className="relative z-10 mx-auto max-w-[1440px] px-5 sm:px-8">
-          <p className="eyebrow">௦௪ / Credits</p>
+          <p className="eyebrow">Credits</p>
           <Reveal wipe>
             <h1 className="display mt-8 text-[clamp(2.4rem,7.2vw,5.6rem)] uppercase">
               Made by <span className="ember-text">hand</span>
@@ -76,7 +76,7 @@ export default function CreditsPage() {
         <div className="mx-auto max-w-[1440px] px-5 py-24 sm:px-8 sm:py-32">
           <div className="grid gap-16 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)]">
             <div>
-              <p className="eyebrow">௦௫ / Contact</p>
+              <p className="eyebrow">Contact</p>
               <Reveal>
                 <h2 className="display mt-8 text-[clamp(1.8rem,4.4vw,3.2rem)] uppercase">
                   Say <span className="ember-text">something</span>
